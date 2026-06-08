@@ -5,7 +5,7 @@ import Complaint from "./models/Complaint.js";
 import Groq from "groq-sdk";
 
 const app = express();
-const groq = new Groq({ apiKey: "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" });
+const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 app.use(cors());
 app.use(express.json());
 
